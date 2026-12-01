@@ -1,5 +1,5 @@
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=CUCUMBER_2347.visitor-badge&left_text=Hits&left_color=%23006106&right_color=%23000000&logo=github&radius=0)
-<img src="https://dcbadge.limes.pink/api/shield/1499474505943486489?theme=clean-inverted&logoColor=presence&style=social" />
+[![Discord](https://dcbadge.limes.pink/api/shield/1499474505943486489?theme=clean-inverted&logoColor=presence&style=social)](https://discord.com/users/1499474505943486489)
 
 ## Hi, Im Cucumber 👋
 
