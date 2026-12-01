@@ -1,6 +1,6 @@
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=CUCUMBER_2347.visitor-badge&left_text=Hits&left_color=%23006106&right_color=%23000000&logo=github&radius=0)
 [![Discord](https://dcbadge.limes.pink/api/shield/1499474505943486489?theme=clean-inverted&logoColor=presence&style=social)](https://discord.com/users/1499474505943486489)
-[![WebSait](https://cucumber2347.vercel.app/assets/mywebsait.html)](https://cucumber2347.vercel.app/index.html?Lua=cucumber)
+[![My Website](https://cucumber2347.vercel.app/assets/mywebsait.svg)](https://cucumber2347.vercel.app/index.html?Lua=cucumber)
 
 ## Hi, Im Cucumber 👋
 
